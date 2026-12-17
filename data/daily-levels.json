@@ -11598,37 +11598,37 @@
   "2026-12-16": {
     "dayStart": 1797408000,
     "expiry": "17DEC26",
-    "maxPain": 45500,
+    "maxPain": 45000,
     "combined": [
       {
-        "strike": 41000,
-        "side": "support",
-        "label": "S2",
-        "total": 205.39999999999998,
-        "extra": false,
-        "rank": 1
-      },
-      {
-        "strike": 42000,
-        "side": "support",
-        "label": "S1",
-        "total": 288.40000000000003,
-        "extra": false,
-        "rank": 0
-      },
-      {
-        "strike": 44000,
+        "strike": 40000,
         "side": "support",
         "label": "S3",
-        "total": 138.3,
+        "total": 155.6,
         "extra": false,
         "rank": 2
       },
       {
-        "strike": 47000,
+        "strike": 41000,
+        "side": "support",
+        "label": "S1",
+        "total": 468.4,
+        "extra": false,
+        "rank": 0
+      },
+      {
+        "strike": 42000,
+        "side": "support",
+        "label": "S2",
+        "total": 272,
+        "extra": false,
+        "rank": 1
+      },
+      {
+        "strike": 44500,
         "side": "resistance",
         "label": "R3",
-        "total": 108.2,
+        "total": 129.5,
         "extra": false,
         "rank": 2
       },
@@ -11651,28 +11651,28 @@
     ],
     "individual": [
       {
-        "strike": 41000,
+        "strike": 40000,
         "side": "support",
-        "label": "S2",
-        "total": 201.2,
+        "label": "S3",
+        "total": 155.6,
         "extra": false,
-        "rank": 1
+        "rank": 2
       },
       {
-        "strike": 42000,
+        "strike": 41000,
         "side": "support",
         "label": "S1",
-        "total": 279.1,
+        "total": 464.2,
         "extra": false,
         "rank": 0
       },
       {
-        "strike": 42500,
+        "strike": 42000,
         "side": "support",
-        "label": "S3",
-        "total": 119.4,
+        "label": "S2",
+        "total": 262.7,
         "extra": false,
-        "rank": 2
+        "rank": 1
       },
       {
         "strike": 48000,
@@ -11699,6 +11699,6 @@
         "rank": 1
       }
     ],
-    "updatedAt": "2026-12-16T19:55:31.403Z"
+    "updatedAt": "2026-12-17T01:19:53.551Z"
   }
 }
