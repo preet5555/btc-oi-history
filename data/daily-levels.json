@@ -12282,37 +12282,37 @@
   "2026-12-22": {
     "dayStart": 1797926400,
     "expiry": "23DEC26",
-    "maxPain": 45500,
+    "maxPain": 45000,
     "combined": [
       {
         "strike": 42000,
         "side": "support",
-        "label": "S1",
-        "total": 103.1,
+        "label": "S2",
+        "total": 103.3,
         "extra": false,
-        "rank": 0
+        "rank": 1
       },
       {
         "strike": 44000,
         "side": "support",
         "label": "S3",
-        "total": 62.6,
+        "total": 94.2,
         "extra": false,
         "rank": 2
       },
       {
-        "strike": 46500,
+        "strike": 45000,
         "side": "support",
-        "label": "S2",
-        "total": 81,
+        "label": "S1",
+        "total": 110.4,
         "extra": false,
-        "rank": 1
+        "rank": 0
       },
       {
-        "strike": 49000,
+        "strike": 46500,
         "side": "resistance",
         "label": "R3",
-        "total": 66.9,
+        "total": 87.9,
         "extra": false,
         "rank": 2
       },
@@ -12338,7 +12338,7 @@
         "strike": 42000,
         "side": "support",
         "label": "S1",
-        "total": 103.1,
+        "total": 103.3,
         "extra": false,
         "rank": 0
       },
@@ -12346,23 +12346,23 @@
         "strike": 44000,
         "side": "support",
         "label": "S2",
-        "total": 59.1,
+        "total": 90.7,
         "extra": false,
         "rank": 1
       },
       {
-        "strike": 46500,
+        "strike": 45000,
         "side": "support",
         "label": "S3",
-        "total": 43.7,
+        "total": 59.8,
         "extra": false,
         "rank": 2
       },
       {
-        "strike": 49000,
+        "strike": 47500,
         "side": "resistance",
         "label": "R3",
-        "total": 66.9,
+        "total": 73.6,
         "extra": false,
         "rank": 2
       },
@@ -12383,6 +12383,6 @@
         "rank": 0
       }
     ],
-    "updatedAt": "2026-12-22T08:35:06.765Z"
+    "updatedAt": "2026-12-22T16:12:16.776Z"
   }
 }
