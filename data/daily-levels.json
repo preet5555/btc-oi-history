@@ -12982,63 +12982,13 @@
   "2026-12-28": {
     "dayStart": 1798444800,
     "expiry": "29DEC26",
-    "maxPain": 49500,
+    "maxPain": 49000,
     "combined": [
       {
         "strike": 47000,
         "side": "support",
-        "label": "S3",
-        "total": 153.7,
-        "extra": false,
-        "rank": 2
-      },
-      {
-        "strike": 49500,
-        "side": "support",
-        "label": "S1",
-        "total": 247.29999999999998,
-        "extra": false,
-        "rank": 0
-      },
-      {
-        "strike": 50000,
-        "side": "support",
         "label": "S2",
-        "total": 200.4,
-        "extra": false,
-        "rank": 1
-      },
-      {
-        "strike": 51000,
-        "side": "resistance",
-        "label": "R2",
-        "total": 124.2,
-        "extra": false,
-        "rank": 1
-      },
-      {
-        "strike": 54000,
-        "side": "resistance",
-        "label": "R3",
-        "total": 82.4,
-        "extra": false,
-        "rank": 2
-      },
-      {
-        "strike": 56000,
-        "side": "resistance",
-        "label": "R1",
-        "total": 133.89999999999998,
-        "extra": false,
-        "rank": 0
-      }
-    ],
-    "individual": [
-      {
-        "strike": 47000,
-        "side": "support",
-        "label": "S2",
-        "total": 150.1,
+        "total": 185.9,
         "extra": false,
         "rank": 1
       },
@@ -13046,43 +12996,93 @@
         "strike": 48000,
         "side": "support",
         "label": "S3",
-        "total": 124.5,
+        "total": 185.3,
         "extra": false,
         "rank": 2
       },
       {
-        "strike": 49500,
-        "side": "support",
-        "label": "S1",
-        "total": 179.2,
-        "extra": false,
-        "rank": 0
-      },
-      {
-        "strike": 51000,
+        "strike": 49000,
         "side": "resistance",
         "label": "R2",
-        "total": 124.2,
+        "total": 327.1,
         "extra": false,
         "rank": 1
       },
       {
-        "strike": 54000,
+        "strike": 49500,
         "side": "resistance",
-        "label": "R3",
-        "total": 82.4,
+        "label": "R1",
+        "total": 533.7,
         "extra": false,
-        "rank": 2
+        "rank": 0
+      },
+      {
+        "strike": 50000,
+        "side": "support",
+        "label": "S1",
+        "total": 242.4,
+        "extra": false,
+        "rank": 0
       },
       {
         "strike": 56000,
         "side": "resistance",
-        "label": "R1",
-        "total": 133.7,
+        "label": "R3",
+        "total": 133.89999999999998,
         "extra": false,
-        "rank": 0
+        "rank": 2
       }
     ],
-    "updatedAt": "2026-12-28T14:52:34.909Z"
+    "individual": [
+      {
+        "strike": 47000,
+        "side": "support",
+        "label": "S1",
+        "total": 182.3,
+        "extra": false,
+        "rank": 0
+      },
+      {
+        "strike": 48000,
+        "side": "support",
+        "label": "S3",
+        "total": 128.4,
+        "extra": false,
+        "rank": 2
+      },
+      {
+        "strike": 49000,
+        "side": "resistance",
+        "label": "R2",
+        "total": 234.2,
+        "extra": false,
+        "rank": 1
+      },
+      {
+        "strike": 49500,
+        "side": "resistance",
+        "label": "R1",
+        "total": 354.4,
+        "extra": false,
+        "rank": 0
+      },
+      {
+        "strike": 49500,
+        "side": "support",
+        "label": "S2",
+        "total": 179.3,
+        "extra": false,
+        "rank": 1
+      },
+      {
+        "strike": 56000,
+        "side": "resistance",
+        "label": "R3",
+        "total": 133.7,
+        "extra": false,
+        "rank": 2
+      }
+    ],
+    "updatedAt": "2026-12-29T00:06:30.183Z"
   }
 }
