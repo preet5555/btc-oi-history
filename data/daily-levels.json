@@ -13418,5 +13418,111 @@
       }
     ],
     "updatedAt": "2027-01-01T07:40:16.675Z"
+  },
+  "2027-01-01": {
+    "dayStart": 1798790400,
+    "expiry": "2JAN27",
+    "maxPain": 49500,
+    "combined": [
+      {
+        "strike": 48500,
+        "side": "support",
+        "label": "S1",
+        "total": 220.20000000000002,
+        "extra": false,
+        "rank": 0
+      },
+      {
+        "strike": 49000,
+        "side": "support",
+        "label": "S2",
+        "total": 168.7,
+        "extra": false,
+        "rank": 1
+      },
+      {
+        "strike": 49500,
+        "side": "support",
+        "label": "S3",
+        "total": 161.39999999999998,
+        "extra": false,
+        "rank": 2
+      },
+      {
+        "strike": 50000,
+        "side": "resistance",
+        "label": "R1",
+        "total": 183.3,
+        "extra": false,
+        "rank": 0
+      },
+      {
+        "strike": 50500,
+        "side": "resistance",
+        "label": "R3",
+        "total": 110.9,
+        "extra": false,
+        "rank": 2
+      },
+      {
+        "strike": 53000,
+        "side": "resistance",
+        "label": "R2",
+        "total": 149.7,
+        "extra": false,
+        "rank": 1
+      }
+    ],
+    "individual": [
+      {
+        "strike": 48000,
+        "side": "support",
+        "label": "S2",
+        "total": 140.8,
+        "extra": false,
+        "rank": 1
+      },
+      {
+        "strike": 48500,
+        "side": "support",
+        "label": "S1",
+        "total": 196.9,
+        "extra": false,
+        "rank": 0
+      },
+      {
+        "strike": 49000,
+        "side": "support",
+        "label": "S3",
+        "total": 136.2,
+        "extra": false,
+        "rank": 2
+      },
+      {
+        "strike": 50000,
+        "side": "resistance",
+        "label": "R1",
+        "total": 150.6,
+        "extra": false,
+        "rank": 0
+      },
+      {
+        "strike": 52000,
+        "side": "resistance",
+        "label": "R3",
+        "total": 98.7,
+        "extra": false,
+        "rank": 2
+      },
+      {
+        "strike": 53000,
+        "side": "resistance",
+        "label": "R2",
+        "total": 149.7,
+        "extra": false,
+        "rank": 1
+      }
+    ],
+    "updatedAt": "2027-01-01T16:05:26.299Z"
   }
 }
